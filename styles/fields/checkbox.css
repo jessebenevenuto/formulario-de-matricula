@@ -5,6 +5,10 @@
   align-items: flex-start;
   gap: .75rem;
 
+  & label {
+    font: var(--text);
+  }
+
   & strong {
     font-weight: 500;
     color: var(--text-highlight);
